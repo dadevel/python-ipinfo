@@ -6,7 +6,7 @@ license = "MIT"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
-    "maxminddb>=3.2.0",
+    "maxminddb>=3.3.0",
 ]
 
 [build-system]
